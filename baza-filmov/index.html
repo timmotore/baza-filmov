@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Filmska baza</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Lastni stili -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container-fluid">
+
+        <!-- 1. vrstica: glava (12 stolpcev) -->
+        <div class="row">
+            <div class="col-12 glava">
+                <a href="index.html" class="naslov">Filmska baza</a>
+            </div>
+        </div>
+
+        <!-- 2. vrstica: zanri (levo) in filmi (desno) -->
+        <div class="row vsebina">
+
+            <!-- Seznam zanrov -->
+            <div class="col-md-6">
+                <div class="d-flex gap-2 mb-3">
+                    <div class="input-group">
+                        <input type="text" id="vnosZanra" class="form-control" placeholder="Nov žanr">
+                        <button type="button" id="dodajZanr" class="btn btn-outline-secondary" disabled>Dodaj</button>
+                    </div>
+                    <button type="button" id="brisiZanr" class="btn btn-danger" disabled>Briši</button>
+                </div>
+
+                <ul id="seznamZanrov" class="list-group">
+                    <li class="list-group-item">Drama</li>
+                    <li class="list-group-item">Triler</li>
+                    <li class="list-group-item">Grozljivka</li>
+                </ul>
+            </div>
+
+            <!-- Tabela filmov -->
+            <div class="col-md-6">
+                <div class="input-group mb-3">
+                    <input type="text" id="vnosFilma" class="form-control" placeholder="Naslov filma">
+                    <button type="button" id="dodajFilm" class="btn btn-primary" disabled>Dodaj</button>
+                </div>
+
+                <table id="tabelaFilmov" class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Film</th>
+                            <th>Žanr</th>
+                            <th>Datum vnosa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+
+                <button type="button" id="brisiFilme" class="btn btn-danger" disabled>Briši</button>
+            </div>
+        </div>
+
+        <!-- 3. vrstica: noga (12 stolpcev) -->
+        <div class="row">
+            <div class="col-12 noga">
+                Avtor: Ime Priimek
+            </div>
+        </div>
+
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Lastna skripta -->
+    <script src="script.js"></script>
+</body>
+</html>
