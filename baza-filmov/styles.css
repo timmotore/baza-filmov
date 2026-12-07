@@ -1,0 +1,44 @@
+/* Glava */
+.glava {
+    background-color: lightblue;
+    padding: 15px 20px;
+    font-size: 1.5rem;
+}
+
+.glava .naslov {
+    color: #212529;
+    text-decoration: none;
+}
+
+.glava .naslov:hover {
+    text-decoration: underline;
+}
+
+/* Osrednji del */
+.vsebina {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Elementi seznama in vrstice tabele so klikljivi */
+#seznamZanrov li,
+#tabelaFilmov tbody tr {
+    cursor: pointer;
+}
+
+/* Izbran zanr */
+#seznamZanrov li.active {
+    font-weight: bold;
+}
+
+/* Izbran film */
+#tabelaFilmov tbody tr.table-danger {
+    font-weight: bold;
+}
+
+/* Noga */
+.noga {
+    background-color: lightgray;
+    padding: 15px 20px;
+    font-size: 1.5rem;
+}
